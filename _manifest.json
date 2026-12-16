@@ -1,0 +1,17 @@
+{
+  "ingested_at_utc": "2026-12-16T15:37:47.703678+00:00",
+  "sources": {
+    "uci_online_retail_ii": {
+      "file": "online_retail_II.xlsx",
+      "size_bytes": 45622278,
+      "origin": "https://archive.ics.uci.edu/dataset/502/online+retail+ii (DOI: 10.24432/C5CG6D)",
+      "licence": "CC BY 4.0"
+    },
+    "ecb_gbp_eur_fx": {
+      "file": "ecb_gbp_eur_2009_2011.csv",
+      "size_bytes": 115193,
+      "origin": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A",
+      "licence": "Public official ECB statistical data"
+    }
+  }
+}

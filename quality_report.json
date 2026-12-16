@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-12-16T15:37:48.179929+00:00",
+  "bronze_rows": 1067371,
+  "dedup_removed": 34335,
+  "sales_rows": 1003214,
+  "returns_rows": 17914,
+  "quarantined_rows": 11908,
+  "valid_total_rows": 1021128,
+  "valid_rate_pct": 95.67,
+  "quarantine_rate_pct": 1.12,
+  "guest_sales_rows": 226637,
+  "guest_sales_pct": 22.59,
+  "fx_join_coverage_pct": 100.0,
+  "reconciliation_passed": true,
+  "quarantine_by_rule": [
+    {
+      "rule": "R3_NON_PRODUCT_SKU",
+      "rows": 5980,
+      "pct_of_bronze": 0.56
+    },
+    {
+      "rule": "R2_NON_POSITIVE_PRICE",
+      "rows": 5928,
+      "pct_of_bronze": 0.555
+    }
+  ]
+}

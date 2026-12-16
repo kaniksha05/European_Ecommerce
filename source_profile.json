@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-12-16T15:37:47.703678+00:00",
+  "retail": {
+    "file": "online_retail_II.xlsx",
+    "size_mb": 45.62,
+    "sheets": {
+      "Year 2009-2010": 525461,
+      "Year 2010-2011": 541910
+    },
+    "total_rows": 1067371,
+    "columns": 8,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2011-12-09 12:50:00",
+    "distinct_invoices": 53628,
+    "distinct_skus": 5305,
+    "distinct_countries": 43,
+    "nulls": {
+      "Invoice": {
+        "nulls": 0,
+        "pct": 0.0
+      },
+      "StockCode": {
+        "nulls": 0,
+        "pct": 0.0
+      },
+      "Description": {
+        "nulls": 4382,
+        "pct": 0.41
+      },
+      "Quantity": {
+        "nulls": 0,
+        "pct": 0.0
+      },
+      "InvoiceDate": {
+        "nulls": 0,
+        "pct": 0.0
+      },
+      "Price": {
+        "nulls": 0,
+        "pct": 0.0
+      },
+      "Customer ID": {
+        "nulls": 243007,
+        "pct": 22.77
+      },
+      "Country": {
+        "nulls": 0,
+        "pct": 0.0
+      }
+    },
+    "anomalies": {
+      "cancellations_C_prefix": 19494,
+      "non_cancel_negative_or_zero_qty": 3457,
+      "non_positive_price": 6207,
+      "non_standard_or_fee_skus": 6093,
+      "missing_customer_id": 243007,
+      "exact_duplicate_rows": 34335
+    },
+    "top_countries": [
+      {
+        "country": "United Kingdom",
+        "rows": 981330
+      },
+      {
+        "country": "EIRE",
+        "rows": 17866
+      },
+      {
+        "country": "Germany",
+        "rows": 17624
+      },
+      {
+        "country": "France",
+        "rows": 14330
+      },
+      {
+        "country": "Netherlands",
+        "rows": 5140
+      },
+      {
+        "country": "Spain",
+        "rows": 3811
+      },
+      {
+        "country": "Switzerland",
+        "rows": 3189
+      },
+      {
+        "country": "Belgium",
+        "rows": 3123
+      },
+      {
+        "country": "Portugal",
+        "rows": 2620
+      },
+      {
+        "country": "Australia",
+        "rows": 1913
+      }
+    ]
+  },
+  "ecb_fx": {
+    "file": "ecb_gbp_eur_2009_2011.csv",
+    "size_kb": 115.2,
+    "rows": 529,
+    "date_min": "2009-12-01",
+    "date_max": "2011-12-09",
+    "gbp_per_eur_min": 0.8104,
+    "gbp_per_eur_max": 0.9114,
+    "null_rates": 6
+  },
+  "join_coverage": {
+    "direct_business_day_only": {
+      "row_coverage_pct": 86.92,
+      "matched_dates": "504/604"
+    },
+    "after_weekend_holiday_forward_fill": {
+      "row_coverage_pct": 100.0,
+      "matched_dates": "604/604"
+    }
+  }
+}
